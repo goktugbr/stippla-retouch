@@ -1,0 +1,12 @@
+{
+  "name": "Stippla Retouch",
+  "identifier": "com.stippla.retouch",
+  "repo": "goktugbr/stippla-retouch",
+  "suite": "Stippla Studio",
+  "colors": { "tile": "#101826", "accent": "#2F6FDE", "mark": "#78BEFF" },
+  "upstream": [
+    { "name": "Krita", "version": "6.0.5", "url": "https://krita.org", "license": "GPL-3.0-or-later" },
+    { "name": "Generative AI for Krita", "version": "2.0.1", "url": "https://github.com/Acly/krita-ai-diffusion", "license": "GPL-3.0" },
+    { "name": "Krita Vision Tools", "version": "3.0.0", "url": "https://github.com/Acly/krita-vision-tools", "license": "GPL-3.0" }
+  ]
+}

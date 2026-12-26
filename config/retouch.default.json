@@ -1,0 +1,11 @@
+{
+  "_comment": "Defaults. setup.ps1 copies this file to retouch.json, which belongs to this computer and is never packaged. comfyui_launch: command that starts ComfyUI (paths may be relative to the Retouch folder), empty = no ComfyUI here. comfyui_dir: folder with ComfyUI's main.py. comfyui_models: optional extra model paths file. comfyui_args: optional extra arguments.",
+  "comfyui_url": "127.0.0.1:8188",
+  "comfyui_launch": [],
+  "comfyui_dir": "",
+  "comfyui_models": "",
+  "comfyui_args": [],
+  "apply_layout_on_first_run": true,
+  "force_classic_shortcuts": true,
+  "show_generative_fill_bar": true
+}

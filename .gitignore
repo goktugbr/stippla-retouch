@@ -1,0 +1,11 @@
+# Downloaded or generated on this PC (scripts/setup.ps1 rebuilds them)
+/app/
+/profile/
+/_downloads/
+/_backup/
+/logs/
+/docs/test/
+# This PC's own settings, e.g. where ComfyUI is
+/config/retouch.json
+__pycache__/
+*.pyc

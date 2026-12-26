@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Stippla Retouch: neutral file type names. Endings come from Qt's own list. -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="image/vnd.adobe.photoshop">
+    <comment>PSD image</comment>
+    <comment xml:lang="tr">PSD görseli</comment>
+    <comment xml:lang="de">PSD-Bild</comment>
+    <magic priority="50">
+      <match type="string" value="8BPS  \0\0\0\0" offset="0" mask="0xffffffff0000ffffffff"/>
+    </magic>
+    <alias type="image/psd"/>
+    <alias type="image/x-psd"/>
+    <alias type="image/photoshop"/>
+    <alias type="image/x-photoshop"/>
+    <alias type="application/photoshop"/>
+    <alias type="application/x-photoshop"/>
+  </mime-type>
+  <mime-type type="image/x-adobe-dng">
+    <comment>DNG negative</comment>
+    <comment xml:lang="tr">DNG negatifi</comment>
+    <comment xml:lang="de">DNG-Negativ</comment>
+    <sub-class-of type="image/x-dcraw"/>
+    <sub-class-of type="image/tiff"/>
+  </mime-type>
+  <mime-type type="application/illustrator">
+    <comment>AI document</comment>
+    <comment xml:lang="tr">AI belgesi</comment>
+    <comment xml:lang="de">AI-Dokument</comment>
+    <alias type="application/vnd.adobe.illustrator"/>
+  </mime-type>
+</mime-info>

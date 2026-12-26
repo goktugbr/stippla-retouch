@@ -1,0 +1,125 @@
+[
+ {
+  "context": "@info:whatsthis",
+  "text": "<title>Workspace</title><p>Select here the output color space used to decode RAW data.</p><p><ul><li><emphasis strong='true'>Raw (no profile)</emphasis>: in this mode, no output color space is used during RAW decoding.</li><li><emphasis strong='true'>sRGB</emphasis>: this is an RGB color space, created cooperatively by Hewlett-Packard and Microsoft. It is the best choice for images destined for the Web and portrait photography.</li><li><emphasis strong='true'>Adobe RGB</emphasis>: this color space is an extended RGB color space, developed by Adobe. It is used for photography applications such as advertising and fine art.</li><li><emphasis strong='true'>Wide Gamut</emphasis>: this color space is an expanded version of the Adobe RGB color space.</li><li><emphasis strong='true'>Pro-Photo</emphasis>: this color space is an RGB color space, developed by Kodak, that offers an especially large gamut designed for use with photographic outputs in mind.</li><li><emphasis strong='true'>Custom</emphasis>: use a custom output color space profile.</li></ul></p>",
+  "en": "<title>Workspace</title><p>Select here the output color space used to decode RAW data.</p><p><ul><li><emphasis strong='true'>Raw (no profile)</emphasis>: in this mode, no output color space is used during RAW decoding.</li><li><emphasis strong='true'>sRGB</emphasis>: this is an RGB color space, created cooperatively by Hewlett-Packard and Microsoft. It is the best choice for images destined for the Web and portrait photography.</li><li><emphasis strong='true'>Wide-gamut RGB (1998)</emphasis>: this color space is an extended RGB color space, published in 1998. It is used for photography applications such as advertising and fine art.</li><li><emphasis strong='true'>Wide Gamut</emphasis>: this color space is an expanded version of the 1998 color space.</li><li><emphasis strong='true'>Pro-Photo</emphasis>: this color space is an RGB color space, developed by Kodak, that offers an especially large gamut designed for use with photographic outputs in mind.</li><li><emphasis strong='true'>Custom</emphasis>: use a custom output color space profile.</li></ul></p>",
+  "tr": "<title>Çalışma Alanı</title><p>Buradan RAW veriyi çözmek için kullanılacak çıktı renk uzayını seçin.</p><p><ul><li><emphasis strong='true'>Ham (doğrusal)</emphasis>: Bu kipte, RAW çözme sırasında hiçbir çıktı renk uzayı kullanılmaz.</li><li><emphasis strong='true'>sRGB</emphasis>: bu Hewlett-Packard ve Microsoft tarafından ortak oluşturulan bir RGB renk uzayıdır. Bu Web ve portre fotoğrafçılığı için amaçlanmış görseller için en iyi seçenektir.</li><li><emphasis strong='true'>Geniş gamlı RGB (1998)</emphasis>: Bu renk uzayı, 1998’de yayımlanan, genişletilmiş bir renk uzayıdır. Reklam ve güzel sanatlar gibi fotoğrafçılık uygulamaları için kullanılır.</li><li><emphasis strong='true'>Geniş Gam</emphasis>: Bu renk uzayı 1998 renk uzayının genişletilmiş bir sürümüdür.</li><li><emphasis strong='true'>Pro-Photo</emphasis>: Bu renk uzayı, Kodak tarafından geliştirilmiş, fotoğrafsal çıktılar düşünülerek tasarlanmış özellikle geniş bir aralık sunan bir RGB renk uzayıdır.</li><li><emphasis strong='true'>Özel</emphasis>: Özel bir çıktı renk uzayı profili kullan.</li></ul></p>",
+  "de": "<title>Workspace</title><p>Select here the output color space used to decode RAW data.</p><p><ul><li><emphasis strong='true'>Raw (no profile)</emphasis>: in this mode, no output color space is used during RAW decoding.</li><li><emphasis strong='true'>sRGB</emphasis>: this is an RGB color space, created cooperatively by Hewlett-Packard and Microsoft. It is the best choice for images destined for the Web and portrait photography.</li><li><emphasis strong='true'>Wide-gamut RGB (1998)</emphasis>: this color space is an extended RGB color space, published in 1998. It is used for photography applications such as advertising and fine art.</li><li><emphasis strong='true'>Wide Gamut</emphasis>: this color space is an expanded version of the 1998 color space.</li><li><emphasis strong='true'>Pro-Photo</emphasis>: this color space is an RGB color space, developed by Kodak, that offers an especially large gamut designed for use with photographic outputs in mind.</li><li><emphasis strong='true'>Custom</emphasis>: use a custom output color space profile.</li></ul></p>"
+ },
+ {
+  "context": "@item:inlistbox Workspace",
+  "text": "Adobe RGB",
+  "en": "Wide-gamut RGB (1998)",
+  "tr": "Geniş gamlı RGB (1998)",
+  "de": "RGB mit großem Farbumfang (1998)"
+ },
+ {
+  "text": "Adobe Brush Library",
+  "en": "ABR brush library",
+  "tr": "ABR fırça kitaplığı",
+  "de": "ABR-Pinselbibliothek"
+ },
+ {
+  "text": "Adobe Style Library",
+  "en": "ASL style library",
+  "tr": "ASL biçem kitaplığı",
+  "de": "ASL-Stilbibliothek"
+ },
+ {
+  "context": "Blending mode - Luminosity/Shine (SAI)",
+  "text": "Luminosity/Shine (SAI)",
+  "en": "Luminosity/Shine (Classic)",
+  "tr": "Parlaklık Gücü/Parla (Klasik)",
+  "de": "Luminosity/Shine (Klassisch)"
+ },
+ {
+  "context": "Blending mode - Hard Mix (Photoshop)",
+  "text": "Hard Mix (Photoshop)",
+  "en": "Hard Mix (Classic)",
+  "tr": "Sert Karışım (Klasik)",
+  "de": "Hard Mix (Klassisch)"
+ },
+ {
+  "context": "Blending mode - Hard Mix Softer (Photoshop)",
+  "text": "Hard Mix Softer (Photoshop)",
+  "en": "Hard Mix Softer (Classic)",
+  "tr": "Yumuşakça Sert Karışım (Klasik)",
+  "de": "Hard Mix Softer (Klassisch)"
+ },
+ {
+  "context": "Blending mode - Soft Light (Photoshop)",
+  "text": "Soft Light (Photoshop)",
+  "en": "Soft Light (Classic)",
+  "tr": "Yumuşak Işık (Klasik)",
+  "de": "Weiches Licht (Klassisch)"
+ },
+ {
+  "context": "From Elle's notes.",
+  "text": "<p>To avoid possible copyright infringement issues, I used 'ClayRGB' (following ArgyllCMS) as the base name for these profiles. As used below, 'Compatible with Adobe RGB 1998' is terminology suggested in the preamble to the AdobeRGB 1998 color space specifications.</p><p>The Adobe RGB 1998 color gamut covers a higher percentage of real-world cyans, greens, and yellow-greens than sRGB, but still doesn't include all printable cyans, greens, yellow-greens, especially when printing using today's high-end, wider gamut, ink jet printers. BetaRGB (not included in the profile pack) and Rec.2020 are better matches for the color gamuts of today's wide gamut printers.</p><p>The Adobe RGB 1998 color gamut is a reasonable approximation to some of today's high-end wide gamut monitors.</p>",
+  "en": "<p>To avoid possible copyright infringement issues, I used 'ClayRGB' (following ArgyllCMS) as the base name for these profiles. As used below, 'compatible with wide-gamut RGB (1998)' refers to the wide-gamut RGB color space specifications published in 1998.</p><p>The wide-gamut RGB (1998) color gamut covers a higher percentage of real-world cyans, greens, and yellow-greens than sRGB, but still doesn't include all printable cyans, greens, yellow-greens, especially when printing using today's high-end, wider gamut, ink jet printers. BetaRGB (not included in the profile pack) and Rec.2020 are better matches for the color gamuts of today's wide gamut printers.</p><p>The wide-gamut RGB (1998) color gamut is a reasonable approximation to some of today's high-end wide gamut monitors.</p>",
+  "tr": "<p>Olası telif hakkı ihlali sorunlarından kaçınmak için bu profillerin temel adı olarak “ClayRGB” (ArgyllCMS’yi takip ettim) kullandım. Aşağıda kullanılan “geniş gamlı RGB (1998) ile uyumlu” terimi, 1998’de yayımlanan geniş gamlı RGB renk uzayı belirtimlerini anlatır.</p><p>Geniş gamlı RGB (1998) renk gamı, sRGB’den daha fazla gerçek dünya camgöbeği renklerini, yeşil ve sarı yeşillikleri kapsar, ancak günümüzün en üst sınıf geniş menzil, mürekkep püskürtmeli yazıcılar kullanarak yazdırırken, özellikle yazdırılabilir camgöbeği renklerini, yeşil, sarı–yeşili içermez. BetaRGB (profil paketine dahil değildir) ve Rec.2020, bugünün geniş gam yazıcılarının renk gamları için daha iyi eşleşmelerdir.</p><p>Geniş gamlı RGB (1998) renk yelpazesi, günümüzün ileri düzey geniş gam monitörlerinin makul bir yaklaşımıdır.</p>",
+  "de": "<p>To avoid possible copyright infringement issues, I used 'ClayRGB' (following ArgyllCMS) as the base name for these profiles. As used below, 'compatible with wide-gamut RGB (1998)' refers to the wide-gamut RGB color space specifications published in 1998.</p><p>The wide-gamut RGB (1998) color gamut covers a higher percentage of real-world cyans, greens, and yellow-greens than sRGB, but still doesn't include all printable cyans, greens, yellow-greens, especially when printing using today's high-end, wider gamut, ink jet printers. BetaRGB (not included in the profile pack) and Rec.2020 are better matches for the color gamuts of today's wide gamut printers.</p><p>The wide-gamut RGB (1998) color gamut is a reasonable approximation to some of today's high-end wide gamut monitors.</p>"
+ },
+ {
+  "context": "From Elle's notes.",
+  "text": "<p>To avoid possible copyright infringement issues, I used 'LargeRGB' (following RawTherapee) as the base name for these profiles.<p>Kodak designed the RIMM/ROMM (ProPhotoRGB) color gamut to include all printable and most real world colors. It includes some imaginary colors and excludes some of the real world blues and violet blues that can be captured by digital cameras. It also excludes some very saturated 'camera-captured' yellows as interpreted by some (and probably many) camera matrix input profiles.</p><p>The ProPhotoRGB primaries are hard-coded into Adobe products such as Lightroom and the Dng-DCP camera 'profiles'. However, other than being large enough to hold a lot of colors, ProPhotoRGB has no particular merit as an RGB working space. Personally I recommend the Rec.2020 or ACEScg profiles over ProPhotoRGB. But if you have an already well-established workflow using ProPhotoRGB, you might find a shift to another RGB working space a little odd, at least at first, and so you have to weight the pros and cons of changing your workflow.</p>",
+  "en": "<p>To avoid possible copyright infringement issues, I used 'LargeRGB' (following RawTherapee) as the base name for these profiles.<p>Kodak designed the RIMM/ROMM (ProPhotoRGB) color gamut to include all printable and most real world colors. It includes some imaginary colors and excludes some of the real world blues and violet blues that can be captured by digital cameras. It also excludes some very saturated 'camera-captured' yellows as interpreted by some (and probably many) camera matrix input profiles.</p><p>The ProPhotoRGB primaries are hard-coded into some photo applications and the Dng-DCP camera 'profiles'. However, other than being large enough to hold a lot of colors, ProPhotoRGB has no particular merit as an RGB working space. Personally I recommend the Rec.2020 or ACEScg profiles over ProPhotoRGB. But if you have an already well-established workflow using ProPhotoRGB, you might find a shift to another RGB working space a little odd, at least at first, and so you have to weight the pros and cons of changing your workflow.</p>",
+  "tr": "<p>Olası telif hakkı ihlali sorunlarından kaçınmak için bu profillerin temel adı olarak “LargeRGB” (aşağıdaki RawTherapee'yi kullandım) kullandım.</p><p>Kodak, RIMM / ROMM (ProPhotoRGB) renk gamını yazdırılabilir ve en gerçek dünya renklerini içerecek şekilde tasarladı. Bazı hayali renkleri içerir ve sayısal kameralar tarafından yakalanabilecek gerçek dünya mavileri ve mor renklerinden bazılarını dışlar. Ayrıca, bazı (ve muhtemelen çok sayıda) kamera matrisi giriş profilleri tarafından yorumlandığı şekliyle, bazı çok doymuş “kamera tarafından yakalanan” sarıları hariç tutuyor.</p><p>ProPhotoRGB ana renkleri, bazı fotoğraf uygulamalarına ve Dng-DCP kamera “profillerine” kodlanmış. Bununla birlikte, çok renk tutabilecek kadar büyük olmanın ötesinde, ProPhotoRGB, RGB çalışma alanı olarak herhangi bir özelliğe sahip değildir. Şahsen BetaRGB, Rec2020 veya ACEScg profilleri ProPhotoRGB öneririm. Ancak, ProPhotoRGB kullanarak önceden belirlenmiş bir iş akışınız varsa en azından ilk başta başka bir RGB çalışma alanına geçişi garip bulabilirsiniz. İş akışınızı değiştirmenin artılarını ve eksilerini değerlendirmeniz gerekir.</p>",
+  "de": "<p>To avoid possible copyright infringement issues, I used 'LargeRGB' (following RawTherapee) as the base name for these profiles.<p>Kodak designed the RIMM/ROMM (ProPhotoRGB) color gamut to include all printable and most real world colors. It includes some imaginary colors and excludes some of the real world blues and violet blues that can be captured by digital cameras. It also excludes some very saturated 'camera-captured' yellows as interpreted by some (and probably many) camera matrix input profiles.</p><p>The ProPhotoRGB primaries are hard-coded into some photo applications and the Dng-DCP camera 'profiles'. However, other than being large enough to hold a lot of colors, ProPhotoRGB has no particular merit as an RGB working space. Personally I recommend the Rec.2020 or ACEScg profiles over ProPhotoRGB. But if you have an already well-established workflow using ProPhotoRGB, you might find a shift to another RGB working space a little odd, at least at first, and so you have to weight the pros and cons of changing your workflow.</p>"
+ },
+ {
+  "context": "From Elle's notes.",
+  "text": "<p>To avoid possible copyright infringement issues, I used 'WideRGB' as the base name for these profiles.</p><p>WideGamutRGB was designed by Adobe to be a wide gamut color space that uses spectral colors as its primaries. Pascale's primary values produce a profile that matches old V2 Widegamut profiles from Adobe and Canon. It is an interesting color space, but shortly after its introduction, Adobe switched their emphasis to the ProPhotoRGB color space.</p>",
+  "en": "<p>To avoid possible copyright infringement issues, I used 'WideRGB' as the base name for these profiles.</p><p>WideGamutRGB was designed to be a wide gamut color space that uses spectral colors as its primaries. Pascale's primary values produce a profile that matches old V2 Widegamut profiles from other vendors. It is an interesting color space, but shortly after its introduction, the emphasis switched to the ProPhotoRGB color space.</p>",
+  "tr": "<p>Olası telif hakkı ihlali sorunlarından kaçınmak için bu profillerin temel adı olarak “WideRGB” kullandım.</p><p>WideGamutRGB, tayfsal renkleri birincil alanlar olarak kullanan geniş bir renk gama alanı olarak tasarlandı. Pascale‘ın temel değerleri, başka üreticilerin eski V2 Widegamut profilleriyle eşleşen bir profil oluşturuyor. İlginç bir renk alanı; ancak tanıtımından kısa süre sonra ağırlık ProPhotoRGB renk alanına kaydı.</p>",
+  "de": "<p>To avoid possible copyright infringement issues, I used 'WideRGB' as the base name for these profiles.</p><p>WideGamutRGB was designed to be a wide gamut color space that uses spectral colors as its primaries. Pascale's primary values produce a profile that matches old V2 Widegamut profiles from other vendors. It is an interesting color space, but shortly after its introduction, the emphasis switched to the ProPhotoRGB color space.</p>"
+ },
+ {
+  "context": "From Elle's notes.",
+  "text": "<p>When editing 8-bit images, you should use a profile with a small color gamut and an approximately or exactly perceptually uniform TRC. Of the profiles supplied in my profile pack, only the sRGB and AdobeRGB1998 (ClayRGB) color spaces are small enough for 8-bit editing. Even with the AdobeRGB1998 color space you need to be careful to not cause posterization. And of course you cannot use the linear gamma versions of these profiles for 8-bit editing.</p>",
+  "en": "<p>When editing 8-bit images, you should use a profile with a small color gamut and an approximately or exactly perceptually uniform TRC. Of the profiles supplied in my profile pack, only the sRGB and wide-gamut RGB (1998) (ClayRGB) color spaces are small enough for 8-bit editing. Even with the wide-gamut RGB (1998) color space you need to be careful to not cause posterization. And of course you cannot use the linear gamma versions of these profiles for 8-bit editing.</p>",
+  "tr": "<p>8 bitlik görselleri düzenlerken, küçük bir renk gamı ve yaklaşık veya tamamen algısal olarak üniform TRC olan bir profil kullanmalısınız. Profil paketinde verilen profillerden yalnızca 8 bit düzenleme için sRGB ve geniş gamlı RGB (1998) (ClayRGB) renk alanları yeterince küçük. Geniş gamlı RGB (1998) renk alanıyla bile, posterizasyona neden olmamak için dikkatli olmanız gerekir. Ve tabii ki 8 bit düzenleme için bu profillerin doğrusal gama sürümlerini kullanamazsınız.</p>",
+  "de": "<p>When editing 8-bit images, you should use a profile with a small color gamut and an approximately or exactly perceptually uniform TRC. Of the profiles supplied in my profile pack, only the sRGB and wide-gamut RGB (1998) (ClayRGB) color spaces are small enough for 8-bit editing. Even with the wide-gamut RGB (1998) color space you need to be careful to not cause posterization. And of course you cannot use the linear gamma versions of these profiles for 8-bit editing.</p>"
+ },
+ {
+  "context": "Height (Photoshop) blend mode for brush texture",
+  "text": "Height (Photoshop)",
+  "en": "Height (Classic)",
+  "tr": "Yükseklik (Klasik)",
+  "de": "Height (Klassisch)"
+ },
+ {
+  "context": "Linear Height (Photoshop) blend mode for brush texture",
+  "text": "Linear Height (Photoshop)",
+  "en": "Linear Height (Classic)",
+  "tr": "Doğrusal Yükseklik (Klasik)",
+  "de": "Linear Height (Klassisch)"
+ },
+ {
+  "text": "Save layers as Photoshop",
+  "en": "Save layers as PSD data",
+  "tr": "Katmanları PSD verisi olarak kaydet",
+  "de": "Ebenen als PSD-Daten speichern"
+ },
+ {
+  "context": "description of a file type",
+  "text": "Adobe Brush Library",
+  "en": "ABR brush library",
+  "tr": "ABR fırça kitaplığı",
+  "de": "ABR-Pinselbibliothek"
+ },
+ {
+  "context": "description of a file type",
+  "text": "Photoshop Image (Large)",
+  "en": "PSD image (large)",
+  "tr": "PSD görseli (büyük)",
+  "de": "PSD-Bild (groß)"
+ },
+ {
+  "context": "description of a file type",
+  "text": "Photoshop Layer Style Library",
+  "en": "ASL layer style library",
+  "tr": "ASL katman biçemi kitaplığı",
+  "de": "ASL-Ebenenstil-Bibliothek"
+ }
+]

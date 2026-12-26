@@ -1,0 +1,7 @@
+{
+    "server_mode": "external",
+    "server_url": "127.0.0.1:8188",
+    "prompt_translation": "tr",
+    "generation_finished_action": "preview",
+    "apply_behavior": "layer"
+}

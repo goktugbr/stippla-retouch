@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=stippla_retouch
+X-Python-2-Compatible=false
+X-Krita-Manual=README.md
+Name=Stippla Retouch
+Comment=Stippla Studio arayüzü: tanıdık düzen, klasik kısayollar ve seçim üzerinde Yapay Zekâyla Doldur
