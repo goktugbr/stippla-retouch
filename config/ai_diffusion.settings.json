@@ -1,6 +1,8 @@
 {
     "server_mode": "external",
     "server_url": "127.0.0.1:8188",
+    "auto_update": false,
+    "civitai_collection": false,
     "prompt_translation": "tr",
     "generation_finished_action": "preview",
     "apply_behavior": "layer"

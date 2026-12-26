@@ -52,6 +52,26 @@ Retouch, **Krita 6**'nın üstüne kurulmuş bir Stippla kabuğudur:
 - Yapay zeka tamamen yerel: bu bilgisayardaki **ComfyUI** (127.0.0.1:8188) kullanılır,
   [Generative AI for Krita](https://github.com/Acly/krita-ai-diffusion) eklentisi üzerinden.
 
+## Privacy
+Retouch has no account and no sign-in of its own, and it sends us nothing: no usage data, no crash reports. After installation it does
+not connect to the internet by itself. If something crashes or you have an idea, we only know if you tell us, on GitHub.
+
+What connects when you ask for it:
+- **Setup** downloads Krita (download.kde.org) and two add-ons (github.com), unless they come with the package.
+- **Links** open in your browser. Pasting or dropping a picture from a web page can fetch it from that page.
+- **The AI plugin** (Generative AI for Krita) has its own update check and a lookup of LoRA files on civitai.com. Both are off; its settings
+  can turn them on. The same settings offer an online service with its own account and the download of AI models. Retouch uses neither.
+- **G'MIC** can update its filters from gmic.eu, **Krita** can show its news, and its plugin importer can fetch an add-on you name. All only when you choose it.
+- **ComfyUI**, if you use AI Fill, is a separate program with its own connections. Retouch talks to it on this computer. Prompts written in
+  Turkish are translated there, on this computer; for that, ComfyUI downloads a list of language packs and, once, the files for Turkish.
+
+Retouch 0.2.4 and older had the update check and the civitai lookup on. The first start of 0.2.5 turns them off once;
+if you turn one on again, it stays on. After a crash, older versions also asked Microsoft's server for debug symbols; 0.2.5 does not.
+The crash log stays on your computer. Details: `offline.py`.
+
+**Türkçe:** Hesap ve giriş yok, bize hiçbir veri gelmez. Retouch kurulduktan sonra kendiliğinden internete bağlanmaz; yukarıdakiler yalnızca sen
+isteyince bağlanır. Çökme ya da fikir olursa GitHub'dan yazman yeterli.
+
 ## Klasörler
 ```
 Retouch\

@@ -90,6 +90,22 @@ function Remove-IniValues([string]$Path, [string]$Group, [hashtable]$Values) {
     [IO.File]::WriteAllLines($Path, [string[]]@($lines), $NoBom)
 }
 
+# offline.py in our plugin switches the automatic connections off once and notes here what was on before.
+# The note goes too, so that a later install does it again.
+function Restore-NetworkDefaults([bool]$OriginalKnown, [string]$Done) {
+    $marker = Join-Path $Keep "network-defaults.json"
+    if (-not (Test-Path -LiteralPath $marker)) { return }
+    $was = Get-Content -LiteralPath $marker -Raw -Encoding UTF8 | ConvertFrom-Json
+    $ai = Get-SharedPath "Roaming\krita\ai_diffusion\settings.json"
+    if (-not $OriginalKnown -and (Test-Path -LiteralPath $ai)) {  # with a backup, the whole file has been put back already
+        $now = Get-Content -LiteralPath $ai -Raw -Encoding UTF8 | ConvertFrom-Json
+        foreach ($key in $was.switched_off) { if ($now.PSObject.Properties[$key] -and $now.$key -eq $false) { $now.$key = $true } }
+        [IO.File]::WriteAllText($ai, ($now | ConvertTo-Json -Depth 10), $NoBom)
+    }
+    New-Item -ItemType Directory -Force $Done | Out-Null
+    Move-Item -LiteralPath $marker $Done
+}
+
 function Restore-OriginalSettings {
     $active = Get-ActiveRetouch
     if ($active -and $active.TrimEnd("\") -ne $Root.TrimEnd("\")) {
@@ -128,6 +144,7 @@ function Restore-OriginalSettings {
         foreach ($p in $json.PSObject.Properties) { $keys[$p.Name] = $p.Value }
         Remove-IniValues (Get-SharedPath "Local\kritashortcutsrc") "Shortcuts" $keys
     }
+    Restore-NetworkDefaults $m.original_known $done
     foreach ($name in $m.new_folders) {
         $path = Get-SharedPath $name
         if ($name -like "*\qmlcache" -and (Test-Path -LiteralPath $path)) { Get-ChildItem -LiteralPath $path -File | Where-Object { $_.Extension -in ".qmlc", ".jsc" } | Remove-Item -Force }  # Krita's compiled screens
